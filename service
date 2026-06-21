@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP Store — ремонт и продажа техники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="logo">AP Store</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#products">Товары</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-contacts">
+                <span>+7 (968) 004-44-10</span>
+                <button class="btn">Заказать звонок</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Ремонт и продажа мобильной и компьютерной техники</h1>
+            <p>Профессиональный ремонт с гарантией. Широкий выбор аксессуаров.</p>
+            <button class="btn btn-primary">Оставить заявку</button>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Наши услуги</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <h3>Ремонт смартфонов</h3>
+                    <p>Замена экранов, аккумуляторов, плат и других компонентов</p>
+                </article>
+                <article class="service-card">
+                    <h3>Ремонт ноутбуков</h3>
+                    <p>Чистка, замена клавиатуры, ремонт материнской платы</p>
+                </article>
+                <article class="service-card">
+                    <h3>Диагностика</h3>
+                    <p>Бесплатная диагностика устройства</p>
+                </article>
+                <article class="service-card">
+                    <h3>Замена запчастей</h3>
+                    <p>Оригинальные и качественные аналоги</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Товары -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>В продаже</h2>
+            <div class="products-grid">
+                <article class="product-card">
+                    <img src="/images/placeholder.jpg" alt="Смартфон">
+                    <h3>Смартфон XYZ</h3>
+                    <p class="price">24 990 ₽</p>
+                    <button class="btn" aria-label="Добавить смартфон XYZ в корзину">В корзину</button>
+                </article>
+                <article class="product-card">
+                    <img src="/images/placeholder.jpg" alt="Наушники">
+                    <h3>Беспроводные наушники</h3>
+                    <p class="price">3 490 ₽</p>
+                    <button class="btn" aria-label="Добавить беспроводные наушники в корзину">В корзину</button>
+                </article>
+                <article class="product-card">
+                    <img src="/images/placeholder.jpg" alt="Зарядка">
+                    <h3>Зарядное устройство</h3>
+                    <p class="price">1 290 ₽</p>
+                    <button class="btn" aria-label="Добавить зарядное устройство в корзину">В корзину</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2>Контакты</h2>
+            <div class="contacts-info">
+                <div>
+                    <h3>Адрес</h3>
+                    <p>Москва, улица Шолохова, 5, корп. 2</p>
+                </div>
+                <div>
+                    <h3>Телефон</h3>
+                    <p>+7 (968) 004-44-10</p>
+                </div>
+                <div>
+                    <h3>Соцсети</h3>
+                    <div class="social-links">
+                        <a href="https://t.me/apstore_novo_peredelkino" target="_blank" class="social-link">Telegram</a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Режим работы</h3>
+                    <p>Ежедневно с 10:00 до 21:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AP Store. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
